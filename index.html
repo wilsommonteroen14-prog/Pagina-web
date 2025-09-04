@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foro - The Vampire Diaries</title>
+  <style>
+    body{font-family: Arial, Helvetica, sans-serif; background:#f3f3f3; color:#222; margin:20px}
+    header{background:#3b3b3b; color:white; padding:10px}
+    h1{margin:0; font-size:20px}
+    main{background:white; padding:10px; margin-top:10px}
+    .thread{border:1px solid #ddd; padding:8px; margin-bottom:8px}
+    .meta{font-size:12px; color:#666}
+    form{border:1px solid #ccc; padding:8px; margin-bottom:12px}
+    label{display:block; margin-top:6px}
+    input[type=text], textarea, select{width:100%; padding:6px; margin-top:4px}
+    input[type=submit]{margin-top:8px; padding:8px 12px}
+    footer{font-size:12px; color:#555; margin-top:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Foro • The Vampire Diaries</h1>
+    <p style="margin:6px 0 0 0">Espacio para hablar de la serie.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Crear nuevo hilo</h2>
+      <form action="#" method="post">
+        <label>Título:
+          <input type="text" name="title" placeholder="Título del hilo">
+        </label>
+        <label>Autor:
+          <input type="text" name="author" placeholder="Tu nombre">
+        </label>
+        <label>Categoría:
+          <select name="category">
+            <option>Episodios</option>
+            <option>Personajes</option>
+            <option>Ships</option>
+            <option>Teorías</option>
+            <option>Spoilers</option>
+          </select>
+        </label>
+        <label>Contenido:
+          <textarea name="content" rows="5" placeholder="Escribe tu mensaje"></textarea>
+        </label>
+        <input type="submit" value="Publicar ">
+      </form>
+    </section>
+
+    <section>
+      <h2>Hilos recientes</h2>
+
+      <div class="thread">
+        <strong>¿Delena o Stelena?</strong>
+        <div class="meta">Por: Ana • Categoría: Ships • 3 comentarios</div>
+        <p>¿Cuál pareja te gusta más y por qué?</p>
+      </div>
+
+      <div class="thread">
+        <strong>Mejor temporada</strong>
+        <div class="meta">Por: Carlos • Categoría: Episodios • 2 comentarios</div>
+        <p>Para mí la temporada 3 fue la mejor por los villanos.</p>
+      </div>
+
+      <div class="thread">
+        <strong>Spoilers: final alternativo (leer con cuidado)</strong>
+        <div class="meta">Por: Lucia • Categoría: Spoilers • 0 comentarios</div>
+        <p>Aquí discuto una idea sobre un final diferente.</p>
+      </div>
+
+    </section>
+
+    <section>
+      <h2>Ver hilo</h2>
+      <article class="thread">
+        <h3>¿Quién fue el villano más memorable?</h3>
+        <div class="meta">Por: Marco • Categoría: Personajes</div>
+        <p>Yo voto por Klaus. Tiene presencia y un arco complejo.</p>
+
+        <h4>Comentarios:</h4>
+        <div class="thread">
+          <strong>ElenaFan:</strong> Coincido, Klaus fue genial.
+        </div>
+        <div class="thread">
+          <strong>DamonLover:</strong> Yo prefiero a Katherine por su inteligencia.
+        </div>
+
+      </article>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Foro no oficial de The Vampire Diaries.</p>
+  </footer>
+</body>
+</html>
